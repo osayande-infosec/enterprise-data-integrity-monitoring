@@ -1,0 +1,165 @@
+{
+  "rules": [
+    {
+      "rule_id": "SCH-001",
+      "name": "Employee Required Columns",
+      "type": "schema",
+      "source": "source_employees.csv",
+      "check": "required_columns",
+      "severity": "critical",
+      "description": "Verify all required HR columns exist",
+      "params": {
+        "columns": ["employee_id", "first_name", "last_name", "email", "department", "hire_date", "status"]
+      }
+    },
+    {
+      "rule_id": "SCH-002",
+      "name": "Payroll Required Columns",
+      "type": "schema",
+      "source": "source_payroll.csv",
+      "check": "required_columns",
+      "severity": "critical",
+      "params": {
+        "columns": ["employee_id", "pay_period", "gross_salary", "net_salary", "department", "status"]
+      }
+    },
+    {
+      "rule_id": "SCH-003",
+      "name": "Employee Email Format",
+      "type": "schema",
+      "source": "source_employees.csv",
+      "check": "format_pattern",
+      "severity": "warning",
+      "params": {
+        "column": "email",
+        "pattern": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$"
+      }
+    },
+    {
+      "rule_id": "SCH-004",
+      "name": "Employee ID Not Null",
+      "type": "schema",
+      "source": "source_employees.csv",
+      "check": "not_null",
+      "severity": "critical",
+      "params": {
+        "columns": ["employee_id", "first_name", "last_name", "email"],
+        "null_threshold_pct": 0
+      }
+    },
+    {
+      "rule_id": "INT-001",
+      "name": "Employee-Payroll ID Match",
+      "type": "integrity",
+      "source": "source_payroll.csv",
+      "check": "referential_integrity",
+      "severity": "critical",
+      "description": "Every payroll record should match an employee record",
+      "params": {
+        "source_column": "employee_id",
+        "target_source": "source_employees.csv",
+        "target_column": "employee_id"
+      }
+    },
+    {
+      "rule_id": "INT-002",
+      "name": "Access Log User Validation",
+      "type": "integrity",
+      "source": "source_access_log.csv",
+      "check": "referential_integrity",
+      "severity": "warning",
+      "description": "Access log users should exist in directory",
+      "params": {
+        "source_column": "employee_id",
+        "target_source": "target_directory.csv",
+        "target_column": "employee_id"
+      }
+    },
+    {
+      "rule_id": "INT-003",
+      "name": "Employee ID Uniqueness",
+      "type": "integrity",
+      "source": "source_employees.csv",
+      "check": "unique",
+      "severity": "critical",
+      "params": {
+        "column": "employee_id"
+      }
+    },
+    {
+      "rule_id": "INT-004",
+      "name": "Payroll Salary Range",
+      "type": "integrity",
+      "source": "source_payroll.csv",
+      "check": "value_range",
+      "severity": "warning",
+      "description": "Gross salary should be between 3000 and 50000",
+      "params": {
+        "column": "gross_salary",
+        "min_value": 3000,
+        "max_value": 50000
+      }
+    },
+    {
+      "rule_id": "INT-005",
+      "name": "Payroll Duplicate Check",
+      "type": "integrity",
+      "source": "source_payroll.csv",
+      "check": "duplicates",
+      "severity": "critical",
+      "params": {
+        "key_columns": ["employee_id", "pay_period"]
+      }
+    },
+    {
+      "rule_id": "FRE-001",
+      "name": "Employee Data Freshness",
+      "type": "freshness",
+      "source": "source_employees.csv",
+      "check": "file_freshness",
+      "severity": "warning",
+      "params": {
+        "max_age_hours": 24
+      }
+    },
+    {
+      "rule_id": "FRE-002",
+      "name": "Access Log Freshness",
+      "type": "freshness",
+      "source": "source_access_log.csv",
+      "check": "file_freshness",
+      "severity": "critical",
+      "params": {
+        "max_age_hours": 12
+      }
+    },
+    {
+      "rule_id": "REC-001",
+      "name": "Employee Count Reconciliation",
+      "type": "reconciliation",
+      "source": "source_employees.csv",
+      "check": "row_count",
+      "severity": "warning",
+      "description": "Employee count should match directory count (within 5%)",
+      "params": {
+        "target_source": "target_directory.csv",
+        "variance_threshold_pct": 5
+      }
+    },
+    {
+      "rule_id": "REC-002",
+      "name": "Active Employee Reconciliation",
+      "type": "reconciliation",
+      "source": "source_employees.csv",
+      "check": "row_count",
+      "severity": "warning",
+      "description": "Active employees should match enabled directory accounts",
+      "params": {
+        "target_source": "target_directory.csv",
+        "source_filter": {"status": "active"},
+        "target_filter": {"account_status": "enabled"},
+        "variance_threshold_pct": 1
+      }
+    }
+  ]
+}

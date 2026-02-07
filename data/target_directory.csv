@@ -1,0 +1,22 @@
+employee_id,display_name,email,department,account_status,last_login,groups
+EMP001,James Liu,james.liu@acmecorp.com,Engineering,enabled,2026-01-28,DevOps;Engineering-All
+EMP002,Sarah Chen,sarah.chen@acmecorp.com,IT Operations,enabled,2026-01-28,IT-Ops;Admin-Group
+EMP003,Michael Torres,michael.torres@acmecorp.com,Engineering,enabled,2026-01-28,DevOps;Engineering-All
+EMP004,Lisa Johnson,lisa.johnson@acmecorp.com,IT Security,enabled,2026-01-28,Security-Team;SOC
+EMP005,David Park,david.park@acmecorp.com,Cloud Ops,enabled,2026-01-28,Cloud-Admins;Engineering-All
+EMP006,Patricia Gomez,patricia.gomez@acmecorp.com,Security Ops,enabled,2026-01-28,SOC;Security-Team
+EMP007,Karen White,karen.white@acmecorp.com,IT Operations,enabled,2026-01-28,IT-Ops;IT-Managers
+EMP008,Tom Richards,tom.richards@acmecorp.com,Network,enabled,2026-01-27,Network-Team
+EMP009,Amy Wilson,amy.wilson@acmecorp.com,Sales,enabled,2026-01-28,Sales-Team
+EMP010,Robert Kim,robert.kim@acmecorp.com,Legal,enabled,2026-01-27,Legal-Team
+EMP011,Jennifer Lee,jennifer.lee@acmecorp.com,HR,enabled,2026-01-28,HR-Team
+EMP012,Chris Brown,chris.brown@acmecorp.com,Operations,enabled,2026-01-26,Ops-Team
+EMP013,Maria Garcia,maria.garcia@acmecorp.com,Finance,enabled,2026-01-28,Finance-Team
+EMP014,John Miller,john.miller@acmecorp.com,Finance,enabled,2026-01-27,Finance-Team
+EMP015,Emma Davis,emma.davis@acmecorp.com,Marketing,enabled,2026-01-28,Marketing-Team
+EMP016,Alex Thompson,alex.thompson@acmecorp.com,Engineering,enabled,2026-01-28,Engineering-All
+EMP017,Rachel Martinez,rachel.martinez@acmecorp.com,HR,enabled,2026-01-28,HR-Team;HR-Managers
+EMP018,Kevin Anderson,kevin.anderson@acmecorp.com,IT Operations,enabled,2026-01-28,IT-Ops;Help-Desk
+EMP019,Nicole Taylor,nicole.taylor@acmecorp.com,IT Security,enabled,2026-01-28,Security-Team;IAM
+EMP020,Daniel Harris,daniel.harris@acmecorp.com,Sales,enabled,2026-01-28,Sales-Team;Sales-Managers
+EMP021,Sandra Clark,sandra.clark@acmecorp.com,Engineering,disabled,2025-11-01,

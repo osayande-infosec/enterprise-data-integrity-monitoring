@@ -1,0 +1,23 @@
+employee_id,first_name,last_name,email,department,hire_date,status,manager_id,location,title
+EMP001,James,Liu,james.liu@acmecorp.com,Engineering,2020-03-15,active,EMP050,HQ,Senior Engineer
+EMP002,Sarah,Chen,sarah.chen@acmecorp.com,IT Operations,2019-06-01,active,EMP050,HQ,Systems Administrator
+EMP003,Michael,Torres,michael.torres@acmecorp.com,Engineering,2021-01-10,active,EMP001,HQ,DevOps Engineer
+EMP004,Lisa,Johnson,lisa.johnson@acmecorp.com,IT Security,2018-09-20,active,EMP050,HQ,Security Analyst
+EMP005,David,Park,david.park@acmecorp.com,Cloud Ops,2022-04-01,active,EMP001,Remote,Cloud Engineer
+EMP006,Patricia,Gomez,patricia.gomez@acmecorp.com,Security Ops,2021-07-15,active,EMP004,HQ,SOC Analyst
+EMP007,Karen,White,karen.white@acmecorp.com,IT Operations,2017-02-28,active,EMP050,HQ,IT Manager
+EMP008,Tom,Richards,tom.richards@acmecorp.com,Network,2020-11-01,active,EMP007,Branch-B,Network Engineer
+EMP009,Amy,Wilson,amy.wilson@acmecorp.com,Sales,2023-01-15,active,EMP020,Remote,Account Executive
+EMP010,Robert,Kim,robert.kim@acmecorp.com,Legal,2019-04-10,active,EMP030,HQ,Paralegal
+EMP011,Jennifer,Lee,jennifer.lee@acmecorp.com,HR,2020-08-20,active,EMP030,HQ,HR Coordinator
+EMP012,Chris,Brown,chris.brown@acmecorp.com,Operations,2022-06-01,active,EMP007,Branch-B,Operations Analyst
+EMP013,Maria,Garcia,maria.garcia@acmecorp.com,Finance,2018-01-05,active,EMP030,HQ,Financial Analyst
+EMP014,John,Miller,john.miller@acmecorp.com,Finance,2021-09-15,active,EMP013,HQ,Accountant
+EMP015,Emma,Davis,emma.davis@acmecorp.com,Marketing,2023-03-01,active,EMP020,Remote,Marketing Specialist
+EMP016,Alex,Thompson,alex.thompson@acmecorp.com,Engineering,2024-01-08,active,EMP001,HQ,Junior Developer
+EMP017,Rachel,Martinez,rachel.martinez@acmecorp.com,HR,2019-11-15,active,EMP030,HQ,HR Manager
+EMP018,Kevin,Anderson,kevin.anderson@acmecorp.com,IT Operations,2023-06-01,active,EMP007,HQ,Help Desk Analyst
+EMP019,Nicole,Taylor,nicole.taylor@acmecorp.com,IT Security,2022-02-14,active,EMP004,Remote,IAM Specialist
+EMP020,Daniel,Harris,daniel.harris@acmecorp.com,Sales,2018-05-20,active,EMP030,HQ,Sales Director
+EMP021,Sandra,Clark,sandra.clark@acmecorp.com,Engineering,2025-11-01,terminated,,HQ,Software Engineer
+EMP099,Test,User,invalid-email,Unknown,not-a-date,active,,HQ,Test
